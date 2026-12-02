@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:25:45Z",
+  "generated_at": "2026-12-02T14:27:18Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Richland",
@@ -17,7 +17,7 @@
     "production_verification_status": "NOT_VERIFIED",
     "production_verification_at": ""
   },
-  "total_signals_suppressed": 113,
+  "total_signals_suppressed": 0,
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
@@ -30,7 +30,7 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 45,
+  "lead_total": 31,
   "records": [
     {
       "lead_id": "lead_498c473c336ba7ae",
@@ -75,7 +75,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_a5fc4502cef3430587b37033ce05eeeb"
+        "ev_01167f98db3547b591c8b642e4268156"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -134,7 +134,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_572503be33ee4ebc9a0a63b10c2b663f"
+        "ev_ddeb9a49e2334bbb820270a4636bcd16"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -193,7 +193,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_3fbd98c18a0b49d687e94aa75eca535e"
+        "ev_a47291fdfcd64060b5f23b0b62111840"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -252,7 +252,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_1afecb55607d424db74adfd0225c7269"
+        "ev_91ac29c5834f45dcb3ee360aee67cb6f"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -311,7 +311,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_39f8121ed5834605a912deb18bf67ede"
+        "ev_8b03a05fe5e04b09b5f1402e5583f00b"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -370,7 +370,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_9777628c46164cf599dec45fff43860c"
+        "ev_69e958f8fd854afe9950d26b04afb8bd"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -429,7 +429,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_8ef67c2037374b3f88ebf183fe727d12"
+        "ev_b29ceccf42554ed394242404802fdb1a"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -488,7 +488,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6515f2c68c244660878c0212e168dcba"
+        "ev_6531ca4f3f2342fd8d122991ba9c5c9e"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -547,7 +547,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_4960850195a94b4c941053039a23da95"
+        "ev_bf3e9c1d8f7443359022315237738314"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -606,7 +606,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_fef88f1ddb6a40b69d6586f63d6dee21"
+        "ev_e7f8de619fca447691f0f183802bc517"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -665,7 +665,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_3ccb67cc84b84560b5a746c510b33802"
+        "ev_0b9c6ebfc1a74e4e8ea6ba589a2a4bf6"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -724,7 +724,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_054a9766674c429e89d1e4a21b3b5ed6"
+        "ev_d9a34c9d8a4a401a9f9e61f2137997d8"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -783,7 +783,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_a4991db761034623a4cf91f1393de9f9"
+        "ev_54e03758617a48eda77c0839774da930"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -842,7 +842,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_7e761a4848a44f118f3aa57520a202e7"
+        "ev_0051099ab61f43899ac888fa1e372002"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -901,7 +901,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_1b107932081c4035a4af3eb8f3548a1b"
+        "ev_513b2ccecc3e4d6788a5a4f30265d123"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -916,969 +916,6 @@
         "match_confidence_low"
       ],
       "display_stages": {}
-    },
-    {
-      "lead_id": "lead_7dfcd20458dfb4cb",
-      "primary_parcel_id": "RIC-PROB-FAB03BCD3F9E",
-      "display_address": "Mary Christina Wright",
-      "display_owner": "Unknown",
-      "display_score": 55,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "estate"
-      ],
-      "stack_contrib_patterns": [
-        "estate"
-      ],
-      "display_pattern_set": [
-        "estate"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_LETTERS_TESTAMENTARY",
-          "delta": 55
-        }
-      ],
-      "display_violations": [],
-      "evidence_ids": [
-        "ev_bd597abf97254c409e900561af836726"
-      ],
-      "primary_source_urls": [
-        "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
-      ],
-      "primary_event_date": "09/02/2026",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {}
-    },
-    {
-      "lead_id": "lead_c279401e5977981d",
-      "primary_parcel_id": "PARCEL-8743FCF21626",
-      "display_address": "1413  CHEROKEE St  APT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure (Resolved â€“ Abated by Owner)"
-      ],
-      "evidence_ids": [
-        "ev_bbd7b0fd9730464c8f5764f9649b8c82"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0408"
-      ],
-      "primary_event_date": "2026-08-12",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_46e6ec2f6154b589",
-      "primary_parcel_id": "PARCEL-E3C446B7F979",
-      "display_address": "1007  DEERWOOD St  UNIT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_8da37e20ef974b4880616ae4dc8c2ae6"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0410"
-      ],
-      "primary_event_date": "2026-08-13",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_be7322d79e741491",
-      "primary_parcel_id": "PARCEL-2093C6551CB5",
-      "display_address": "1303  MAPLE St  APT 1, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_20786f789e4f420aaa1ab323a34f2ce0"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-4857"
-      ],
-      "primary_event_date": "2026-07-28",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_258969f2eeac4d8c",
-      "primary_parcel_id": "PARCEL-8867474996DD",
-      "display_address": "1220  WOODROW St  UNIT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_4e2e27d33d14457382c319d3777a1d59"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-4926"
-      ],
-      "primary_event_date": "2026-07-28",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_33d6fa3e686c459f",
-      "primary_parcel_id": "PARCEL-4006BA3EE150",
-      "display_address": "1007  DEERWOOD St  UNIT B, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_05063c500cef466fb05c48deaed5014b"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0411"
-      ],
-      "primary_event_date": "2026-08-13",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_3262585557d7e51b",
-      "primary_parcel_id": "PARCEL-AB34602BC134",
-      "display_address": "1024  HOUSE St  APT B, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_6bf14583f5b147c49c4c0d2cb3fdcf01"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0325"
-      ],
-      "primary_event_date": "2026-07-15",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_63788d42d27f777f",
-      "primary_parcel_id": "PARCEL-1F1E7F716AE9",
-      "display_address": "1015  MULLER Ave  UNIT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_6646cc96cf7945d08a0ba4eed1cfd06e"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-5037"
-      ],
-      "primary_event_date": "2026-07-29",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_da1968d9a36bb0d8",
-      "primary_parcel_id": "PARCEL-D1D1CD59678C",
-      "display_address": "1024  HOUSE St  APT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_05e2e98542bc482d8ab0662f500e1603"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0326"
-      ],
-      "primary_event_date": "2026-07-15",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_f87aa5e9a9584ac4",
-      "primary_parcel_id": "PARCEL-5ADE0F67DCF7",
-      "display_address": "1303  MAPLE St  APT 2, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_4a5232c5288049f7aa45cb4f9ed2d490"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-4858"
-      ],
-      "primary_event_date": "2026-07-28",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_2cba6bf69b06cf80",
-      "primary_parcel_id": "PARCEL-05BDFCD74891",
-      "display_address": "1208  BUSH RIVER Rd  APT L-2, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Vacant Building - Residential (Open)"
-      ],
-      "evidence_ids": [
-        "ev_3c2028cf10c445a2bccd97bfd9994afc"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#VBR-2026-0035"
-      ],
-      "primary_event_date": "2026-04-30",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Code case: Vacant Building - Residential (Open)",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_b290e80566cb1e7b",
-      "primary_parcel_id": "PARCEL-D67DA6872BBA",
-      "display_address": "320 S BELTLINE Blvd  APT 25C, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
-        }
-      ],
-      "display_violations": [
-        "Residential Boarded Building"
-      ],
-      "evidence_ids": [
-        "ev_6bba737973004a82b7810b5c9289c20f"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D1099&outFields=*&f=json"
-      ],
-      "primary_event_date": "2025-03-19",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_757d473fec86d23f",
-      "primary_parcel_id": "PARCEL-194D945414C9",
-      "display_address": "124  DUKE Ave  UNIT C, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_e761e9cb8f9e4c4990aeb5ca38dc5f37"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#VBNR-2026-0076"
-      ],
-      "primary_event_date": "2026-02-16",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Code case: Vacant Building Not Registered (In Violation)",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_761530ffdec76527",
-      "primary_parcel_id": "PARCEL-8E406A48C148",
-      "display_address": "124  DUKE Ave  UNIT B, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_28476ace67fb459fb5d0d37cbdeb4761"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#VBNR-2026-0074"
-      ],
-      "primary_event_date": "2026-02-16",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Code case: Vacant Building Not Registered (In Violation)",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_d6a4118b4206110e",
-      "primary_parcel_id": "PARCEL-343C3D313A4C",
-      "display_address": "124  DUKE Ave  UNIT A, COLUMBIA",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered (In Violation)"
-      ],
-      "evidence_ids": [
-        "ev_55cceb95f7884cc58492e46a0f461f88"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#VBNR-2026-0075"
-      ],
-      "primary_event_date": "2026-02-16",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Code case: Vacant Building Not Registered (In Violation)",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
     },
     {
       "lead_id": "lead_3db2c7f449936de9",
@@ -1937,7 +974,7 @@
         "Vacant Building Not Registered"
       ],
       "evidence_ids": [
-        "ev_89cd86bc7cfd40f98828fb48d291d5a8"
+        "ev_94c3f00933e6417d949308636312b447"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D6111&outFields=*&f=json"
@@ -2014,12 +1051,89 @@
         "Residential Boarded Building"
       ],
       "evidence_ids": [
-        "ev_2d8ecd871e874a1bae30ab97ba132ce7"
+        "ev_cfa969b983be4d67981ae37e4a20ab1a"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D769&outFields=*&f=json"
       ],
       "primary_event_date": "2025-05-06",
+      "expected_sale_date": null,
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "placeholder",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "match_confidence_low"
+      ],
+      "display_stages": {},
+      "display_vacancy": "building",
+      "display_vacancy_basis": "Condemnation notice",
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_b290e80566cb1e7b",
+      "primary_parcel_id": "PARCEL-D67DA6872BBA",
+      "display_address": "320 S BELTLINE Blvd  APT 25C",
+      "display_owner": "Unknown",
+      "display_score": 50,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "code"
+      ],
+      "stack_contrib_patterns": [
+        "code"
+      ],
+      "display_pattern_set": [
+        "code"
+      ],
+      "display_attributes": [
+        "vacant"
+      ],
+      "display_deal_paths": [
+        "flip",
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "flip",
+          "confidence": "moderate",
+          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
+        },
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_CONDEMNATION_NOTICE",
+          "delta": 45
+        },
+        {
+          "factor": "attribute_bonus",
+          "delta": 5
+        }
+      ],
+      "display_violations": [
+        "Residential Boarded Building"
+      ],
+      "evidence_ids": [
+        "ev_2de773af9e29422889251dafa8263ca1"
+      ],
+      "primary_source_urls": [
+        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D1099&outFields=*&f=json"
+      ],
+      "primary_event_date": "2025-03-19",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
@@ -2091,7 +1205,7 @@
         "Vacant Building Not Registered"
       ],
       "evidence_ids": [
-        "ev_99d905af25f94a35934a6d6718173214"
+        "ev_8dd2948a491c46498c8c12b7ad0af894"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7687&outFields=*&f=json"
@@ -2166,7 +1280,7 @@
         "Vacant Lot"
       ],
       "evidence_ids": [
-        "ev_af5fe99b02594f1e85984fc042dc4029"
+        "ev_44daba75700b4eb1a3ca487431958814"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2599&outFields=*&f=json"
@@ -2243,7 +1357,7 @@
         "Vacant Building Not Registered"
       ],
       "evidence_ids": [
-        "ev_e8bfee8556fc418890ac16e07c17f9ff"
+        "ev_1bc1fa07b4dd4a14a685580ed7df81a1"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D6113&outFields=*&f=json"
@@ -2320,7 +1434,7 @@
         "Vacant Building Not Registered"
       ],
       "evidence_ids": [
-        "ev_f0de59f53d214e15a55e2265f1709d29"
+        "ev_4e6473c2ef4047c0a794527c03a943f5"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D3322&outFields=*&f=json"
@@ -2397,7 +1511,7 @@
         "Vacant Building Not Registered"
       ],
       "evidence_ids": [
-        "ev_811589d7de9e451788f3ddc23f52a6bb"
+        "ev_7034476e42164335ae096ebccd3d6b1a"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D8420&outFields=*&f=json"
@@ -2462,7 +1576,7 @@
         "Residential Premise"
       ],
       "evidence_ids": [
-        "ev_f7cff41738da4b5ca8502a3b75221da4"
+        "ev_b5ea061c994b4da8879db7a053f572b2"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7426&outFields=*&f=json"
@@ -2525,7 +1639,7 @@
         "Residential Premise"
       ],
       "evidence_ids": [
-        "ev_867f84140fd4418696bb5ea80cb7a8ab"
+        "ev_30020508e9ad490387fc11030f95bca0"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D825&outFields=*&f=json"
@@ -2588,7 +1702,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_eacd08d56b9c4c34b1393294fa3e2fd5"
+        "ev_8722090e51c24281946d635af59c8011"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D783&outFields=*&f=json"
@@ -2651,7 +1765,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_73df71e9995642dc9128fdeaacd78ac5"
+        "ev_fef20df4cc014bbdb7cde79a2db7cc38"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D897&outFields=*&f=json"
@@ -2714,7 +1828,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_b46d7c7c6fb84839acca3693a5d4bb59"
+        "ev_2c46df0f96c44462a36831c6fab414d8"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2029&outFields=*&f=json"
@@ -2777,7 +1891,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_a70baf50dc6049b486ac2d147a2588d0"
+        "ev_97567c685a6241eb9705cee6396aa190"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D4365&outFields=*&f=json"
@@ -2840,7 +1954,7 @@
         "Accessory Structure"
       ],
       "evidence_ids": [
-        "ev_5324505e0505498fb6a168d633257a14"
+        "ev_c86d0dc485574fd4b7ee5c3d73307d9f"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7300&outFields=*&f=json"
@@ -2903,7 +2017,7 @@
         "Residential Premise"
       ],
       "evidence_ids": [
-        "ev_d29a864ed78e493b9c83bd94628127c9"
+        "ev_99042bd585f343eca535c751440d6c56"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2681&outFields=*&f=json"
@@ -2923,21 +2037,21 @@
     }
   ],
   "pattern_counts": {
-    "code": 29,
-    "estate": 16
+    "code": 16,
+    "estate": 15
   },
   "attribute_counts": {
     "vacant": 8
   },
   "stack_depth_distribution": {
-    "1": 45
+    "1": 31
   },
   "score_tier_distribution": {
-    "Archive": 21,
-    "Workable": 24
+    "Archive": 8,
+    "Workable": 23
   },
   "deal_path_distribution": {
     "flip": 8,
-    "wholesale": 45
+    "wholesale": 31
   }
 }
