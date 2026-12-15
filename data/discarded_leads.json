@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:29:48Z",
+  "generated_at": "2026-12-15T14:47:40Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Richland",
@@ -17,11 +17,11 @@
     "production_verification_status": "NOT_VERIFIED",
     "production_verification_at": ""
   },
-  "total_signals_suppressed": 0,
+  "total_signals_suppressed": 102,
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 0.0,
+    "match_confidence_avg": 67.36720554272517,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -30,7 +30,7 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 34,
+  "lead_total": 24,
   "records": [
     {
       "lead_id": "lead_25969a8aece6da28",
@@ -75,7 +75,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_88800fe4992843fa97dcc142939d1ec9"
+        "ev_dc136ff4a9d7413d9f8602c1695bc6ed"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -84,10 +84,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -134,7 +134,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_1d764d1abe1944aa9d96afb07d045398"
+        "ev_fb8e5073d3a147b4969d838a3fed3938"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -143,10 +143,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -193,7 +193,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_8734a9b4590b41d69651cb2f7c0699a9"
+        "ev_90b4d9acd76646ee98dadfc36ce1cc2b"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -202,10 +202,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -252,7 +252,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_500f611d09da4c95af7d2e69513f8870"
+        "ev_ae6839dc21944bfd954524be5260b7b7"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -261,10 +261,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -311,7 +311,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b334bf681f204eb7a2304a31254e0a7b"
+        "ev_fe172a75d7e04cbf82a5d03ccaf57c04"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -320,10 +320,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -370,7 +370,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_906afd9b76c740678e7b90ea4010ea22"
+        "ev_529912aee4014379a26bc4a1194c0d4d"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -379,10 +379,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -429,7 +429,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_0deacdfd093c4eeb941f1d6fbe40666f"
+        "ev_d1734839026b40dcb83d1ac8cc709883"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -438,10 +438,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -488,7 +488,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_1252c392321646f29c1543f099e68ab9"
+        "ev_1e83ad158184429f8e9a824302ca80f7"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -497,10 +497,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -547,7 +547,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6a565a59a0b740f899442ef933aa8ea5"
+        "ev_ad361cf8ae544057b67de0087099de55"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -556,10 +556,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -606,7 +606,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_2650e3d6c0284039a97014999d2c7566"
+        "ev_5ac351da751444e19abeaa8760dcf596"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -615,10 +615,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -665,7 +665,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_78034c9f064f4e85a60f2f6ebc5feb76"
+        "ev_3c4fb0f547c04db0b8594b94782e3a0d"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -674,10 +674,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -724,7 +724,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_04a1c5f54ae2490e804b9142399f95c6"
+        "ev_83ce9c2d307244d4b89a36c6f43c97d6"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -733,10 +733,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -783,7 +783,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_e35818a73e56462eb4298aeeed493c5c"
+        "ev_62c0e60bd1b34dfead513ccd1ba6dd2f"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -792,10 +792,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -842,7 +842,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_50ba89a9f0c4464f98e923d1d8052225"
+        "ev_019f65196e294bf7ae96f938b18ea0df"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -851,10 +851,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -901,7 +901,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_c4bb5c6210674490a7475640d7dedf74"
+        "ev_d2e5e2fe009f4e0baa43c74c620e03cb"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -910,10 +910,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -960,7 +960,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_ef3facdfce96479c97787320e44e46fc"
+        "ev_10bdfd70bf9448ffba2f74d8bf1e00dc"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -969,10 +969,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
@@ -1019,7 +1019,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_a31fa1af608a4159b3b2fa5bca0c3ed5"
+        "ev_d1326cbf779c4b3fba4d7613ccc76522"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -1028,28 +1028,28 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {}
     },
     {
-      "lead_id": "lead_9486ab37534150fc",
-      "primary_parcel_id": "RIC-PROB-1DB47D015C27",
-      "display_address": "Marid Locklear",
+      "lead_id": "lead_c32c07df4fcc1bc5",
+      "primary_parcel_id": "PARCEL-B4B0A4CB28CA",
+      "display_address": "1007 DEERWOOD St UNIT A, COLUMBIA",
       "display_owner": "Unknown",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 25,
+      "display_tier": "Archive",
       "display_patterns": [
-        "estate"
+        "code"
       ],
       "stack_contrib_patterns": [
-        "estate"
+        "code"
       ],
       "display_pattern_set": [
-        "estate"
+        "code"
       ],
       "display_attributes": [],
       "display_deal_paths": [
@@ -1072,111 +1072,166 @@
       "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_LETTERS_TESTAMENTARY",
-          "delta": 55
-        }
-      ],
-      "display_violations": [],
-      "evidence_ids": [
-        "ev_180878236b434dc08a104399cf8acbec"
-      ],
-      "primary_source_urls": [
-        "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
-      ],
-      "primary_event_date": "09/15/2026",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {}
-    },
-    {
-      "lead_id": "lead_3db2c7f449936de9",
-      "primary_parcel_id": "PARCEL-C3043DBD9C4A",
-      "display_address": "2230  HAMPTON St  UNIT B",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
+          "factor": "base_CODE_VIOLATION_NOTICE",
+          "delta": 25
         }
       ],
       "display_violations": [
-        "Vacant Building Not Registered"
+        "Residential Structure (In Violation)"
       ],
       "evidence_ids": [
-        "ev_15871f1e52904f879f68c6c9d1f80043"
+        "ev_deec7dd7e6bb41c4b5a49e0d5a17f6fa"
       ],
       "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D6111&outFields=*&f=json"
+        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0410"
       ],
-      "primary_event_date": "2023-06-29",
+      "primary_event_date": "2026-08-13",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
       "display_property_type": "condo",
       "display_property_type_basis": "address unit"
     },
     {
-      "lead_id": "lead_f1ba4d16eed5b46e",
-      "primary_parcel_id": "PARCEL-61BB53EBBF44",
-      "display_address": "1400 E MULLER Ave  APT B",
+      "lead_id": "lead_438e42c915665ce6",
+      "primary_parcel_id": "PARCEL-3C24880E577D",
+      "display_address": "1007 DEERWOOD St UNIT B, COLUMBIA",
       "display_owner": "Unknown",
-      "display_score": 50,
+      "display_score": 25,
+      "display_tier": "Archive",
+      "display_patterns": [
+        "code"
+      ],
+      "stack_contrib_patterns": [
+        "code"
+      ],
+      "display_pattern_set": [
+        "code"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_CODE_VIOLATION_NOTICE",
+          "delta": 25
+        }
+      ],
+      "display_violations": [
+        "Residential Structure (In Violation)"
+      ],
+      "evidence_ids": [
+        "ev_3e6edebb066d4ffeb702e525b31a0d63"
+      ],
+      "primary_source_urls": [
+        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERS-2026-0411"
+      ],
+      "primary_event_date": "2026-08-13",
+      "expected_sale_date": null,
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {},
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_8c6ddbecfb4ea3da",
+      "primary_parcel_id": "R09109-02-07",
+      "display_address": "2805 COLUMBIA AVE Apt 1, COLUMBIA, SC",
+      "display_owner": "JAMES MIRANDA",
+      "display_score": 25,
+      "display_tier": "Archive",
+      "display_patterns": [
+        "code"
+      ],
+      "stack_contrib_patterns": [
+        "code"
+      ],
+      "display_pattern_set": [
+        "code"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": 1915,
+      "display_match_confidence": 75,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_CODE_VIOLATION_NOTICE",
+          "delta": 25
+        }
+      ],
+      "display_violations": [
+        "Residential Premise (In Violation)"
+      ],
+      "evidence_ids": [
+        "ev_f5de34e861ff4050b15098bc503be442"
+      ],
+      "primary_source_urls": [
+        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-1044"
+      ],
+      "primary_event_date": "2026-05-12",
+      "expected_sale_date": null,
+      "parcel_master_status": "matched_bcad_uncertain",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "housenum_root_city",
+      "candidate_parcel_ids": [
+        "R09109-02-07"
+      ],
+      "review_flags": [
+        "address_match_uncertain"
+      ],
+      "display_stages": {},
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_669e49796c6d07f0",
+      "primary_parcel_id": "R13883-01-01",
+      "display_address": "320 S BELTLINE BLVD UNIT 1A, COLUMBIA, SC",
+      "display_owner": "SC PROPERTIES - WOODLAND LLC",
+      "display_score": 52,
       "display_tier": "Workable",
       "display_patterns": [
         "code"
@@ -1188,6 +1243,7 @@
         "code"
       ],
       "display_attributes": [
+        "entity_owned",
         "vacant"
       ],
       "display_deal_paths": [
@@ -1211,8 +1267,8 @@
       "display_assessed_value": null,
       "display_last_sale_price": null,
       "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
+      "display_year_built": 1949,
+      "display_match_confidence": 60,
       "stack_depth": 1,
       "score_reasons": [
         {
@@ -1221,103 +1277,202 @@
         },
         {
           "factor": "attribute_bonus",
-          "delta": 5
+          "delta": 7
         }
       ],
       "display_violations": [
         "Residential Boarded Building"
       ],
       "evidence_ids": [
-        "ev_01962b0e85554a18807939b074ce6db9"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D769&outFields=*&f=json"
-      ],
-      "primary_event_date": "2025-05-06",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_b290e80566cb1e7b",
-      "primary_parcel_id": "PARCEL-D67DA6872BBA",
-      "display_address": "320 S BELTLINE Blvd  APT 25C",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
-        }
-      ],
-      "display_violations": [
-        "Residential Boarded Building"
-      ],
-      "evidence_ids": [
-        "ev_4fe9c8ae0c0a40369f9fb05a4e3b6bbc"
+        "ev_7e5468640e9e41d297cff8569f60629d"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D1099&outFields=*&f=json"
       ],
       "primary_event_date": "2025-03-19",
       "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status": "multi_parcel_address",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
+      "parcel_master_match_method": "housenum_root_city_multi",
+      "candidate_parcel_ids": [
+        "R13883-01-82",
+        "R13883-01-06",
+        "R13883-01-07",
+        "R13883-01-04",
+        "R13883-02-05",
+        "R13883-02-22",
+        "R13883-02-23",
+        "R13883-01-05",
+        "R13883-01-24",
+        "R13883-01-88",
+        "R13883-02-17",
+        "R13883-02-25",
+        "R13883-02-29",
+        "R13883-02-32",
+        "R13883-02-18",
+        "R13883-01-01",
+        "R13883-01-09",
+        "R13883-02-02",
+        "R13883-02-07",
+        "R13883-02-10",
+        "R13883-02-30",
+        "R13883-03-33",
+        "R13883-01-10",
+        "R13883-02-34",
+        "R13883-03-35",
+        "R13883-01-02",
+        "R13883-01-20",
+        "R13883-01-15",
+        "R13883-02-01",
+        "R13883-02-14",
+        "R13883-03-36",
+        "R13883-01-11",
+        "R13883-01-18",
+        "R13883-02-12",
+        "R13883-03-32",
+        "R13883-01-16",
+        "R13883-01-17",
+        "R13883-01-21",
+        "R13883-01-79",
+        "R13883-01-86",
+        "R13883-03-38",
+        "R13883-03-39",
+        "R13883-01-22",
+        "R13883-01-87",
+        "R13883-02-09",
+        "R13883-01-84",
+        "R13883-02-11",
+        "R13883-02-28",
+        "R13883-02-31",
+        "R13883-03-41",
+        "R13883-02-19",
+        "R13883-02-39",
+        "R13883-03-40",
+        "R13883-01-90",
+        "R13883-02-03",
+        "R13883-02-40",
+        "R13883-01-14",
+        "R13883-02-24",
+        "R13883-01-23",
+        "R13883-01-83",
+        "R13883-02-15",
+        "R13883-02-16",
+        "R13883-02-35",
+        "R13883-01-03",
+        "R13883-01-80",
+        "R13883-01-85",
+        "R13883-02-06",
+        "R13883-03-01",
+        "R13883-01-19",
+        "R13883-01-81",
+        "R13883-01-89",
+        "R13883-02-04",
+        "R13883-02-37",
+        "R13883-02-27",
+        "R13883-02-36",
+        "R13883-03-31",
+        "R13883-01-08",
+        "R13883-01-12",
+        "R13883-02-08",
+        "R13883-02-13",
+        "R13883-02-21",
+        "R13883-02-26",
+        "R13883-02-33",
+        "R13883-03-34",
+        "R13883-01-65",
+        "R13883-02-20",
+        "R13883-02-38",
+        "R13883-03-37",
+        "R13883-01-13",
+        "R13883-01-91",
+        "R13883-01-92",
+        "R13883-01-94",
+        "R13883-01-60",
+        "R13883-01-62",
+        "R13883-01-63",
+        "R13883-01-66",
+        "R13883-01-69",
+        "R13883-01-70",
+        "R13883-01-67",
+        "R13883-01-64",
+        "R13883-01-71",
+        "R13883-01-72",
+        "R13883-01-75",
+        "R13883-01-77",
+        "R13883-01-68",
+        "R13883-01-76",
+        "R13883-01-93",
+        "R13883-01-74",
+        "R13883-01-78",
+        "R13883-01-61",
+        "R13883-01-73",
+        "R13883-01-37",
+        "R13883-03-19",
+        "R13883-03-06",
+        "R13883-03-09",
+        "R13883-01-30",
+        "R13883-01-45",
+        "R13883-03-08",
+        "R13883-03-15",
+        "R13883-03-16",
+        "R13883-01-27",
+        "R13883-01-59",
+        "R13883-03-04",
+        "R13883-03-29",
+        "R13883-01-35",
+        "R13883-01-53",
+        "R13883-01-56",
+        "R13883-01-49",
+        "R13883-01-55",
+        "R13883-03-12",
+        "R13883-03-14",
+        "R13883-03-24",
+        "R13883-01-29",
+        "R13883-01-36",
+        "R13883-01-40",
+        "R13883-01-46",
+        "R13883-01-47",
+        "R13883-01-54",
+        "R13883-03-22",
+        "R13883-01-33",
+        "R13883-03-18",
+        "R13883-01-25",
+        "R13883-01-44",
+        "R13883-03-03",
+        "R13883-01-51",
+        "R13883-01-52",
+        "R13883-03-02",
+        "R13883-03-26",
+        "R13883-03-10",
+        "R13883-03-25",
+        "R13883-01-26",
+        "R13883-01-39",
+        "R13883-03-07",
+        "R13883-03-21",
+        "R13883-03-28",
+        "R13883-01-34",
+        "R13883-01-43",
+        "R13883-03-11",
+        "R13883-03-27",
+        "R13883-03-23",
+        "R13883-01-31",
+        "R13883-01-38",
+        "R13883-01-41",
+        "R13883-01-42",
+        "R13883-03-05",
+        "R13883-03-20",
+        "R13883-01-28",
+        "R13883-03-30",
+        "R13883-01-32",
+        "R13883-01-58",
+        "R13883-03-13",
+        "R13883-01-48",
+        "R13883-01-50",
+        "R13883-01-57",
+        "R13883-03-17"
+      ],
       "review_flags": [
-        "match_confidence_low"
+        "multi_parcel_address"
       ],
       "display_stages": {},
       "display_vacancy": "building",
@@ -1326,84 +1481,9 @@
       "display_property_type_basis": "address unit"
     },
     {
-      "lead_id": "lead_39d81543a3ce11b5",
-      "primary_parcel_id": "PARCEL-A7FE5A5CCAD1",
-      "display_address": "2406  SUMTER St  UNIT",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered"
-      ],
-      "evidence_ids": [
-        "ev_27928d874f584794a70fdcc467a65afc"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7687&outFields=*&f=json"
-      ],
-      "primary_event_date": "2024-09-03",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice"
-    },
-    {
       "lead_id": "lead_e187bb451475cfc5",
       "primary_parcel_id": "PARCEL-813E263F79AA",
-      "display_address": "4209  CONNERS St  UNIT B",
+      "display_address": "4209  CONNERS St  UNIT B, COLUMBIA",
       "display_owner": "Unknown",
       "display_score": 50,
       "display_tier": "Workable",
@@ -1457,7 +1537,7 @@
         "Vacant Lot"
       ],
       "evidence_ids": [
-        "ev_27b75e7f2f8c4d3a863e5bec0ffd4209"
+        "ev_2050651bd0554dafaed91482e2aa1111"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2599&outFields=*&f=json"
@@ -1466,10 +1546,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {},
       "display_vacancy": "building",
@@ -1478,12 +1558,12 @@
       "display_property_type_basis": "address unit"
     },
     {
-      "lead_id": "lead_564af49ede8e4377",
-      "primary_parcel_id": "PARCEL-5503EC603799",
-      "display_address": "2230  HAMPTON St  UNIT A",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
+      "lead_id": "lead_2ad6189584d40b16",
+      "primary_parcel_id": "R16548-01-02",
+      "display_address": "4600 FORT JACKSON BLVD UNIT 210, COLUMBIA, SC",
+      "display_owner": "4600 FORT JACKSON BOULEVARD LLC",
+      "display_score": 27,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -1494,18 +1574,12 @@
         "code"
       ],
       "display_attributes": [
-        "vacant"
+        "entity_owned"
       ],
       "display_deal_paths": [
-        "flip",
         "wholesale"
       ],
       "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
         {
           "path": "wholesale",
           "confidence": "moderate",
@@ -1517,507 +1591,215 @@
       "display_assessed_value": null,
       "display_last_sale_price": null,
       "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
+      "display_year_built": 1949,
+      "display_match_confidence": 60,
       "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
+          "factor": "base_CODE_VIOLATION_NOTICE",
+          "delta": 25
         },
         {
           "factor": "attribute_bonus",
-          "delta": 5
+          "delta": 2
         }
       ],
       "display_violations": [
-        "Vacant Building Not Registered"
+        "Accessory Structure"
       ],
       "evidence_ids": [
-        "ev_d20ef1592e074e56adf43e6252371e3e"
+        "ev_fb9de2420b7540b4a9a11e3be1e2081c"
       ],
       "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D6113&outFields=*&f=json"
-      ],
-      "primary_event_date": "2023-06-29",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_b9fdb3544fa49af3",
-      "primary_parcel_id": "PARCEL-C76E64BEBB48",
-      "display_address": "1930  MARION St  APT 15I",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered"
-      ],
-      "evidence_ids": [
-        "ev_16d6e773bf264d6591b33e4e6b4d80aa"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D3322&outFields=*&f=json"
-      ],
-      "primary_event_date": "2023-03-21",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_812f4d9d67acdf81",
-      "primary_parcel_id": "PARCEL-EE567CF15CC1",
-      "display_address": "1840  HAMPTON St  UNIT 3",
-      "display_owner": "Unknown",
-      "display_score": 50,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [
-        "vacant"
-      ],
-      "display_deal_paths": [
-        "flip",
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "flip",
-          "confidence": "moderate",
-          "rationale": "Vacant parcel facing distress (non-demolition); rehab flip candidate."
-        },
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CONDEMNATION_NOTICE",
-          "delta": 45
-        },
-        {
-          "factor": "attribute_bonus",
-          "delta": 5
-        }
-      ],
-      "display_violations": [
-        "Vacant Building Not Registered"
-      ],
-      "evidence_ids": [
-        "ev_3aa39b32190149b6b9fd3aeeedd11afb"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D8420&outFields=*&f=json"
-      ],
-      "primary_event_date": "2023-03-15",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_vacancy": "building",
-      "display_vacancy_basis": "Condemnation notice",
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_b7255c5fc7e82091",
-      "primary_parcel_id": "PARCEL-E4FE2EA391EE",
-      "display_address": "2301  APPLE VALLEY Rd  UNIT B",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise"
-      ],
-      "evidence_ids": [
-        "ev_96a4371d0caf4d8bbd041f2916c18f77"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7426&outFields=*&f=json"
-      ],
-      "primary_event_date": "2025-05-23",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_af7070c93a2afca3",
-      "primary_parcel_id": "PARCEL-3FD53F5CEF4C",
-      "display_address": "2130  APPLE VALLEY Rd  UNIT B",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise"
-      ],
-      "evidence_ids": [
-        "ev_d5a4bd9bf3304a1db523639745c22b6c"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D825&outFields=*&f=json"
-      ],
-      "primary_event_date": "2025-05-21",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_111388f1c5924ec2",
-      "primary_parcel_id": "PARCEL-37128E84BFCC",
-      "display_address": "1005  CRAVEN St  UNIT C",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure"
-      ],
-      "evidence_ids": [
-        "ev_73bad6a646b2449fb8fda9142050f6ca"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D783&outFields=*&f=json"
-      ],
-      "primary_event_date": "2025-03-17",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_63e97dc0545b8e19",
-      "primary_parcel_id": "PARCEL-F24A8F879DFC",
-      "display_address": "921  MARLBORO St  APT 15-3",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure"
-      ],
-      "evidence_ids": [
-        "ev_58eceab8d7f94de8884b18933a992ab4"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D897&outFields=*&f=json"
+        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D998&outFields=*&f=json"
       ],
       "primary_event_date": "2024-11-26",
       "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status": "multi_parcel_address",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
+      "parcel_master_match_method": "housenum_root_city_multi",
+      "candidate_parcel_ids": [
+        "R16548-03-34",
+        "R16548-03-36",
+        "R16548-03-50",
+        "R16548-03-38",
+        "R16548-03-39",
+        "R16548-03-28",
+        "R16548-03-35",
+        "R16548-03-41",
+        "R16548-01-03",
+        "R16548-03-30",
+        "R16548-03-53",
+        "R16548-03-32",
+        "R16548-03-55",
+        "R16548-01-06",
+        "R16548-01-60",
+        "R16548-03-54",
+        "R16548-01-56",
+        "R16548-03-29",
+        "R16548-03-31",
+        "R16548-03-45",
+        "R16548-01-05",
+        "R16548-02-62",
+        "R16548-03-40",
+        "R16548-01-02",
+        "R16548-01-07",
+        "R16548-03-37",
+        "R16548-03-43",
+        "R16548-01-51",
+        "R16548-03-48",
+        "R16548-01-08",
+        "R16548-01-57",
+        "R16548-01-61",
+        "R16548-03-52",
+        "R16548-02-43",
+        "R16548-02-57",
+        "R16548-02-35",
+        "R16548-02-54",
+        "R16548-02-49",
+        "R16548-03-05",
+        "R16548-03-11",
+        "R16548-02-52",
+        "R16548-03-13",
+        "R16548-03-22",
+        "R16548-02-50",
+        "R16548-03-27",
+        "R16548-01-24",
+        "R16548-03-14",
+        "R16548-02-05",
+        "R16548-01-27",
+        "R16548-02-46",
+        "R16548-02-01",
+        "R16548-01-45",
+        "R16548-01-40",
+        "R16548-01-36",
+        "R16548-03-33",
+        "R16548-03-44",
+        "R16548-03-47",
+        "R16548-01-26",
+        "R16548-01-39",
+        "R16548-02-03",
+        "R16548-02-45",
+        "R16548-03-18",
+        "R16548-03-42",
+        "R16548-03-49",
+        "R16548-03-51",
+        "R16548-02-04",
+        "R16548-02-25",
+        "R16548-01-41",
+        "R16548-02-26",
+        "R16548-01-16",
+        "R16548-03-10",
+        "R16548-01-04",
+        "R16548-01-58",
+        "R16548-02-23",
+        "R16548-03-46",
+        "R16548-03-08",
+        "R16548-03-15",
+        "R16548-03-56",
+        "R16548-01-20",
+        "R16548-01-18",
+        "R16548-01-30",
+        "R16548-01-49",
+        "R16548-02-38",
+        "R16548-01-42",
+        "R16548-01-47",
+        "R16548-01-14",
+        "R16548-01-19",
+        "R16548-01-33",
+        "R16548-01-46",
+        "R16548-01-59",
+        "R16548-01-15",
+        "R16548-02-39",
+        "R16548-01-44",
+        "R16548-01-22",
+        "R16548-01-25",
+        "R16548-01-31",
+        "R16548-01-55",
+        "R16548-01-35",
+        "R16548-01-43",
+        "R16548-01-50",
+        "R16548-02-15",
+        "R16548-02-18",
+        "R16548-02-20",
+        "R16548-01-38",
+        "R16548-01-54",
+        "R16548-01-29",
+        "R16548-01-17",
+        "R16548-01-37",
+        "R16548-01-48",
+        "R16548-01-23",
+        "R16548-01-52",
+        "R16548-02-48",
+        "R16548-01-28",
+        "R16548-01-53",
+        "R16548-02-40",
+        "R16548-02-41",
+        "R16548-02-33",
+        "R16548-02-13",
+        "R16548-02-31",
+        "R16548-02-14",
+        "R16548-02-21",
+        "R16548-01-34",
+        "R16548-02-19",
+        "R16548-02-12",
+        "R16548-02-07",
+        "R16548-02-08",
+        "R16548-02-10",
+        "R16548-01-32",
+        "R16548-02-22",
+        "R16548-01-10",
+        "R16548-02-47",
+        "R16548-02-59",
+        "R16548-03-20",
+        "R16548-02-06",
+        "R16548-03-06",
+        "R16548-01-13",
+        "R16548-02-24",
+        "R16548-02-56",
+        "R16548-02-29",
+        "R16548-02-36",
+        "R16548-02-61",
+        "R16548-03-02",
+        "R16548-03-09",
+        "R16548-03-03",
+        "R16548-03-17",
+        "R16548-02-27",
+        "R16548-02-28",
+        "R16548-02-55",
+        "R16548-03-23",
+        "R16548-02-51",
+        "R16548-03-25",
+        "R16548-03-24",
+        "R16548-03-04",
+        "R16548-01-11",
+        "R16548-02-44",
+        "R16548-03-07",
+        "R16548-03-19",
+        "R16548-03-16",
+        "R16548-01-21",
+        "R16548-02-34",
+        "R16548-02-02",
+        "R16548-02-30",
+        "R16548-01-09",
+        "R16548-02-53",
+        "R16548-02-58",
+        "R16548-02-37",
+        "R16548-03-12",
+        "R16548-01-12",
+        "R16548-02-17",
+        "R16548-02-09",
+        "R16548-02-32",
+        "R16548-02-42",
+        "R16548-02-60",
+        "R16548-03-21",
+        "R16548-02-11",
+        "R16548-02-16",
+        "R16548-03-01",
+        "R16548-03-26"
+      ],
       "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_deecaf79e0e83ad9",
-      "primary_parcel_id": "PARCEL-6F6B898D5337",
-      "display_address": "3815  MONROE St  UNIT A",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Structure"
-      ],
-      "evidence_ids": [
-        "ev_97512a236a76421e8ae31f9bf4d59064"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2029&outFields=*&f=json"
-      ],
-      "primary_event_date": "2024-11-06",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
+        "multi_parcel_address"
       ],
       "display_stages": {},
       "display_property_type": "condo",
@@ -2026,7 +1808,7 @@
     {
       "lead_id": "lead_f2d3be1ba7b4ac6e",
       "primary_parcel_id": "PARCEL-5467E9598DFF",
-      "display_address": "506  GRAYMONT Ave  UNIT A",
+      "display_address": "506  GRAYMONT Ave  UNIT A, COLUMBIA",
       "display_owner": "Unknown",
       "display_score": 25,
       "display_tier": "Archive",
@@ -2068,7 +1850,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_fc4b9825116844d7affb9e7ea0f94ec0"
+        "ev_9369e8401e5546faa13c8601d9338349"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D4365&outFields=*&f=json"
@@ -2077,136 +1859,10 @@
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
+      "parcel_master_match_method": "no_match",
       "candidate_parcel_ids": [],
       "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_3d110f754b57a13d",
-      "primary_parcel_id": "PARCEL-EE0BBF139E24",
-      "display_address": "504  GRAYMONT Ave  UNIT A",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Accessory Structure"
-      ],
-      "evidence_ids": [
-        "ev_fb285fe5e4af4bcd9640144bcfbdb63a"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D7300&outFields=*&f=json"
-      ],
-      "primary_event_date": "2024-10-23",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
-      ],
-      "display_stages": {},
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
-    {
-      "lead_id": "lead_5ef8a3b1293aa074",
-      "primary_parcel_id": "PARCEL-D14E754C79E8",
-      "display_address": "2841  HURON St  UNIT A",
-      "display_owner": "Unknown",
-      "display_score": 25,
-      "display_tier": "Archive",
-      "display_patterns": [
-        "code"
-      ],
-      "stack_contrib_patterns": [
-        "code"
-      ],
-      "display_pattern_set": [
-        "code"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_CODE_VIOLATION_NOTICE",
-          "delta": 25
-        }
-      ],
-      "display_violations": [
-        "Residential Premise"
-      ],
-      "evidence_ids": [
-        "ev_62ebf812cadd422abba605ccd7be1013"
-      ],
-      "primary_source_urls": [
-        "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2681&outFields=*&f=json"
-      ],
-      "primary_event_date": "2023-11-14",
-      "expected_sale_date": null,
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "placeholder",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "match_confidence_low"
+        "parcel_not_found_in_bcad"
       ],
       "display_stages": {},
       "display_property_type": "condo",
@@ -2214,21 +1870,22 @@
     }
   ],
   "pattern_counts": {
-    "code": 16,
-    "estate": 18
+    "code": 7,
+    "estate": 17
   },
   "attribute_counts": {
-    "vacant": 8
+    "entity_owned": 2,
+    "vacant": 2
   },
   "stack_depth_distribution": {
-    "1": 34
+    "1": 24
   },
   "score_tier_distribution": {
-    "Archive": 8,
-    "Workable": 26
+    "Archive": 5,
+    "Workable": 19
   },
   "deal_path_distribution": {
-    "flip": 8,
-    "wholesale": 34
+    "flip": 2,
+    "wholesale": 24
   }
 }
