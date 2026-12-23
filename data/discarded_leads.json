@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:49:05Z",
+  "generated_at": "2026-12-23T15:02:05Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Richland",
@@ -21,7 +21,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 84.72961249277039,
+    "match_confidence_avg": 84.6806358381503,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -30,8 +30,67 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 23,
+  "lead_total": 24,
   "records": [
+    {
+      "lead_id": "lead_7d9342f485d90c95",
+      "primary_parcel_id": "RIC-PROB-5DE823BC11AF",
+      "display_address": "Margaret G Curtis",
+      "display_owner": "Unknown",
+      "display_score": 55,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "estate"
+      ],
+      "stack_contrib_patterns": [
+        "estate"
+      ],
+      "display_pattern_set": [
+        "estate"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_LETTERS_TESTAMENTARY",
+          "delta": 55
+        }
+      ],
+      "display_violations": [],
+      "evidence_ids": [
+        "ev_e46b18fcdf4b4295bea0a2f9186f0fe5"
+      ],
+      "primary_source_urls": [
+        "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
+      ],
+      "primary_event_date": "12/21/2026",
+      "expected_sale_date": null,
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {}
+    },
     {
       "lead_id": "lead_3010e2d9df6bc541",
       "primary_parcel_id": "RIC-PROB-22879C7B8472",
@@ -75,7 +134,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_3162165f659b4e2a87076e3ba8d50f89"
+        "ev_6f96adc2a6ac48a89d1a7f600e443606"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -134,7 +193,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_a9248880bc314a97bef224e04f2e0df5"
+        "ev_f927b5acb94e43b6abc45cbac2e36e1e"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -193,7 +252,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b19d8ea919e5431aa6ca4e61211614e0"
+        "ev_6ee6dfd48a4842af9f8fb2e1395b2bde"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -252,7 +311,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_7387ac5471bc4fb8a6548c8282a6867d"
+        "ev_f420fdb065854ed5814b4ed3ee740602"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -311,7 +370,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_dc9cc2f38438497c9f7d3af52efddb42"
+        "ev_ce9c6ae05f7b4f799f8eb2e51c7405fe"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -370,7 +429,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_4b45bc53c3074b50a324fe03218ca9ff"
+        "ev_1287c3a803144c28b350772c68bd6cd5"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -429,7 +488,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_17bf3a6c2ddc4e9a85a5f70dcc8159d3"
+        "ev_b828e5b399384247a22e737e49c5f361"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -488,7 +547,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b0e0048631d44e2a83422144bb4138a4"
+        "ev_20dd7198c65e48939b5fa8ff208578f0"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -547,7 +606,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_32167977e43a41cc97bd2467ea1e4867"
+        "ev_f393c6071d614e33a484b714d560a2ea"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -606,7 +665,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_376d545f78a04188bace062c3aaf44c0"
+        "ev_6ab50b6dcf2149dc9a7cc3728af00a1a"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -665,7 +724,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_3aa1129a7be844238fccf036756bbd21"
+        "ev_65ea1b7504de4173b7e9f9cd0dd73ed4"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -724,7 +783,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_cbd0cbc2451648b4a54a6cc09e6602c0"
+        "ev_3a25ab8bbd0b49b3afd21040353c1e3c"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -783,7 +842,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_737e6e85fca64125bb89d8db9dee830f"
+        "ev_7a2d9ab89a3343d2b041973422979e80"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -842,7 +901,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_4f0ffa2f20344d8abede74f5c77afc51"
+        "ev_ee53189d481047bf9905ae347fe63ebb"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -901,7 +960,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_616b20300da74b969c2cac94812a4dda"
+        "ev_d30a42e0058f44b18931ac801bbdf916"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -960,7 +1019,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_5eb5b5f1b2bc4e65bfc36c82358d91e9"
+        "ev_fd83756cc63c4fc0914868c643b2a631"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -1029,7 +1088,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b00989bef2384ad7bc3ea2331179ca5f"
+        "ev_f0f7bce55124450fb5f8679b9530bbb1"
       ],
       "primary_source_urls": [
         "https://sales.hutchenslawfirm.com/SCfcSalesList.aspx#26326-174349"
@@ -1096,7 +1155,7 @@
         "Residential Premise (In Violation)"
       ],
       "evidence_ids": [
-        "ev_9761e5b5c5f6423d82f3941c8ced9cc3"
+        "ev_d2011889fb844e55bf79a69e4dc45f55"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-1044"
@@ -1171,7 +1230,7 @@
         "Residential Boarded Building"
       ],
       "evidence_ids": [
-        "ev_0f26334de16c4efcac5f24f85cd33255"
+        "ev_4d6a796e2e394b0983ebabd4da61d94a"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D1099&outFields=*&f=json"
@@ -1246,7 +1305,7 @@
         "Vacant Lot"
       ],
       "evidence_ids": [
-        "ev_c968c8acbbd641f2b6f41378c602df79"
+        "ev_3aecef82f3d744f7b3cf1360b091d364"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2599&outFields=*&f=json"
@@ -1318,7 +1377,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_a40cdb8adf6c4db5aee329dd7afc4978"
+        "ev_3b5a8f469a224de89f6cbd16124af9ad"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D783&outFields=*&f=json"
@@ -1385,7 +1444,7 @@
         "Accessory Structure"
       ],
       "evidence_ids": [
-        "ev_78c823a2e3c04aadb8768fdf21f42d00"
+        "ev_a4253e5dead64886a0a5e3da218808b1"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D998&outFields=*&f=json"
@@ -1627,7 +1686,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_ebcb83cc4b334f08be1180183fd93268"
+        "ev_b0f99bc139664ca4a573d92039c4c11c"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D4365&outFields=*&f=json"
@@ -1648,7 +1707,7 @@
   ],
   "pattern_counts": {
     "code": 6,
-    "estate": 16,
+    "estate": 17,
     "foreclosure": 1
   },
   "attribute_counts": {
@@ -1657,15 +1716,15 @@
     "vacant": 2
   },
   "stack_depth_distribution": {
-    "1": 23
+    "1": 24
   },
   "score_tier_distribution": {
     "Archive": 4,
     "Strong": 1,
-    "Workable": 18
+    "Workable": 19
   },
   "deal_path_distribution": {
     "flip": 2,
-    "wholesale": 23
+    "wholesale": 24
   }
 }
