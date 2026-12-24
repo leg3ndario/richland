@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:02:05Z",
+  "generated_at": "2026-12-24T15:31:17Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Richland",
@@ -21,7 +21,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 84.6806358381503,
+    "match_confidence_avg": 84.72961249277039,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -75,7 +75,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_e46b18fcdf4b4295bea0a2f9186f0fe5"
+        "ev_2e5eb1c7af1744399bf7cbbe353b64a8"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -134,7 +134,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6f96adc2a6ac48a89d1a7f600e443606"
+        "ev_91a5aeaffa544c1fa913dcb2ab4d97ce"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -193,7 +193,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f927b5acb94e43b6abc45cbac2e36e1e"
+        "ev_af684e36732f4a98a7a9ad20f2a4e9bc"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -252,7 +252,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6ee6dfd48a4842af9f8fb2e1395b2bde"
+        "ev_43bf9cdb3b3c4e8e98ba66b0fd8f974f"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -311,7 +311,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f420fdb065854ed5814b4ed3ee740602"
+        "ev_d0a77c1eff1f4c10a6cc081448ef67bb"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -370,7 +370,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_ce9c6ae05f7b4f799f8eb2e51c7405fe"
+        "ev_6ac798fdf7364bec8cfaf1dfd458f494"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -429,7 +429,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_1287c3a803144c28b350772c68bd6cd5"
+        "ev_46cee32fd139473b937bf04b931fe00d"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -488,7 +488,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b828e5b399384247a22e737e49c5f361"
+        "ev_f3c46ebf2f4a4a469d98bddf20e7b934"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -547,7 +547,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_20dd7198c65e48939b5fa8ff208578f0"
+        "ev_4cf113e46e12428d96ed57d6999a3e84"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -606,7 +606,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f393c6071d614e33a484b714d560a2ea"
+        "ev_e5864bdc07a844148ab05f1ee0f9ecde"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -665,7 +665,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6ab50b6dcf2149dc9a7cc3728af00a1a"
+        "ev_d6e18091649b4a1995004c3542362a3a"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -724,7 +724,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_65ea1b7504de4173b7e9f9cd0dd73ed4"
+        "ev_51cba519a5734932962acb501845be4c"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -783,7 +783,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_3a25ab8bbd0b49b3afd21040353c1e3c"
+        "ev_83f48a13ef164be5946b802624542f32"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -842,7 +842,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_7a2d9ab89a3343d2b041973422979e80"
+        "ev_21075f40f548454fad787d40409011de"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -901,7 +901,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_ee53189d481047bf9905ae347fe63ebb"
+        "ev_a1df498993dd41bab4e032a49143f884"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -960,7 +960,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_d30a42e0058f44b18931ac801bbdf916"
+        "ev_12be7dd1f3d541ab800775273ad99213"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -1019,7 +1019,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_fd83756cc63c4fc0914868c643b2a631"
+        "ev_cefa1b55d9134aefa2b10a0ccdc8222f"
       ],
       "primary_source_urls": [
         "https://www7.richlandcountysc.gov/EstateInquiry/main.aspx"
@@ -1088,7 +1088,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f0f7bce55124450fb5f8679b9530bbb1"
+        "ev_22de072fdf1c48e99e721dadabf95871"
       ],
       "primary_source_urls": [
         "https://sales.hutchenslawfirm.com/SCfcSalesList.aspx#26326-174349"
@@ -1155,7 +1155,7 @@
         "Residential Premise (In Violation)"
       ],
       "evidence_ids": [
-        "ev_d2011889fb844e55bf79a69e4dc45f55"
+        "ev_ecb85898a5df4c24bcb042a1c91af7db"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0#CERP-2026-1044"
@@ -1230,7 +1230,7 @@
         "Residential Boarded Building"
       ],
       "evidence_ids": [
-        "ev_4d6a796e2e394b0983ebabd4da61d94a"
+        "ev_d4a8f7297f5f4abca93d938765dcee78"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D1099&outFields=*&f=json"
@@ -1305,7 +1305,7 @@
         "Vacant Lot"
       ],
       "evidence_ids": [
-        "ev_3aecef82f3d744f7b3cf1360b091d364"
+        "ev_a25e2add166e442c8516177f43133dbe"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D2599&outFields=*&f=json"
@@ -1377,7 +1377,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_3b5a8f469a224de89f6cbd16124af9ad"
+        "ev_bfeaa0c996504dc98e3aecf945341d83"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D783&outFields=*&f=json"
@@ -1444,7 +1444,7 @@
         "Accessory Structure"
       ],
       "evidence_ids": [
-        "ev_a4253e5dead64886a0a5e3da218808b1"
+        "ev_94aeb719afb7412f8f57e362b82549a1"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D998&outFields=*&f=json"
@@ -1686,7 +1686,7 @@
         "Residential Structure"
       ],
       "evidence_ids": [
-        "ev_b0f99bc139664ca4a573d92039c4c11c"
+        "ev_409e82924d95410dad8f36ce0c746191"
       ],
       "primary_source_urls": [
         "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0/query?where=OBJECTID%3D4365&outFields=*&f=json"
